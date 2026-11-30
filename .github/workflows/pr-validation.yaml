@@ -64,7 +64,7 @@ jobs:
       - name: Install cosign
         uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
-          cosign-release: v3.1.4
+          cosign-release: v3.1.5
 
       - name: Setup Flux CLI
         uses: fluxcd/flux2/action@da2d22d3690191a315822612085f424e4133b06a # main
