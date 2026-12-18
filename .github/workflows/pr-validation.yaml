@@ -67,7 +67,7 @@ jobs:
           cosign-release: v3.1.6
 
       - name: Setup Flux CLI
-        uses: fluxcd/flux2/action@da2d22d3690191a315822612085f424e4133b06a # main
+        uses: fluxcd/flux2/action@6aedc27d4ce7a3966234b8b9be194245ce41103f # main
 
       - name: Setup Python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
