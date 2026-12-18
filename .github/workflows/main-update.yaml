@@ -87,7 +87,7 @@ jobs:
           cosign-release: v3.1.6
 
       - name: Setup Flux CLI
-        uses: fluxcd/flux2/action@da2d22d3690191a315822612085f424e4133b06a # main
+        uses: fluxcd/flux2/action@6aedc27d4ce7a3966234b8b9be194245ce41103f # main
         with:
           version: 2.10.1 # the latest lookup fails intermittently
 
@@ -210,7 +210,7 @@ jobs:
           cosign-release: v3.1.6
 
       - name: Setup Flux CLI
-        uses: fluxcd/flux2/action@da2d22d3690191a315822612085f424e4133b06a # main
+        uses: fluxcd/flux2/action@6aedc27d4ce7a3966234b8b9be194245ce41103f # main
         with:
           version: 2.10.1 # the latest lookup fails intermittently
 
@@ -408,7 +408,7 @@ jobs:
 
       - name: Create GitHub release
         if: ${{ env.SKIP != 'true' }}
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3
         with:
           tag_name: ${{ env.version }}
           name: Release ${{ env.version }}
