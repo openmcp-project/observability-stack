@@ -4,7 +4,7 @@ KUSTOMIZATIONS_LOCATION_PREFIX: ${REPOSITORY_CONTEXT}/observability-stack/kustom
 CHARTS_LOCATION_PREFIX: ${REPOSITORY_CONTEXT}/observability-stack/charts
 
 # cert-manager
-CERT_MANAGER_VERSION: "v1.21.3"
+CERT_MANAGER_VERSION: "v1.22.0"
 
 # metrics-operator
 METRICS_OPERATOR_VERSION: "v1.2.4"
